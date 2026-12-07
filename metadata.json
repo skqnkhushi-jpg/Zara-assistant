@@ -1,0 +1,6 @@
+{
+  "name": "Zara Voice Assistant",
+  "description": "A realistic, emotionally expressive personal voice companion named Zara who speaks Bangla and English, calls you Boss, comforts you, and writes code.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API", "voice_interaction", "ai_assistant"]
+}
